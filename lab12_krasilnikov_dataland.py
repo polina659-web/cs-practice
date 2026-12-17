@@ -168,19 +168,12 @@ def build_dataset(urls: dict[str, str]) -> pd.DataFrame:
     return df
 
 
-def build_and_show_four_charts(df: pd.DataFrame, out_dir: Path) -> list[Path]:
+def build_and_show_charts(df: pd.DataFrame, out_dir: Path) -> list[Path]:
     out_dir.mkdir(parents=True, exist_ok=True)
     plt.rcParams["font.sans-serif"] = "DejaVu Sans"
     plt.rcParams["axes.unicode_minus"] = False
 
     chart_specs = [
-        (
-            "height_profile",
-            "01_growth_and_profile.png",
-            "В. Красильников — рост и профиль",
-            "Значение из записей профиля / таблиц",
-            "#1e4e8c",
-        ),
         (
             "attack",
             "02_attack_stats.png",
@@ -267,18 +260,19 @@ def main() -> None:
         except Exception as exc:
             dl.show(str(exc), "Предупреждение при dl.write")
 
-    charts = build_and_show_four_charts(dataset, OUTPUT_DIR)
+    charts = build_and_show_charts(dataset, OUTPUT_DIR)
+    metrics_for_summary = ["attack", "block", "defense_serve"]
     summary = pd.DataFrame(
         {
-            "metric": ["height_profile", "attack", "block", "defense_serve"],
+            "metric": metrics_for_summary,
             "chart_file": [p.name for p in charts],
             "rows_count": [
                 int((dataset["metric"] == m).sum())
-                for m in ["height_profile", "attack", "block", "defense_serve"]
+                for m in metrics_for_summary
             ],
         }
     )
-    dl.show(summary, "Сводка по 4 графикам и метрикам")
+    dl.show(summary, "Сводка по графикам и метрикам")
 
 
 if __name__ == "__main__":

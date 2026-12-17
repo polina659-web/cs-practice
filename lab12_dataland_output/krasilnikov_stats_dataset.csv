@@ -96,7 +96,7 @@
 2022.0,wiki_ru,table_0,defense_serve,2.0,2022—2023 | Константин Семёнов
 2023.0,wiki_ru,table_0,defense_serve,2.0,2022—2023 | Константин Семёнов
 2023.0,wiki_ru,table_0,defense_serve,2.0,2023— н. в. | Владислав Рейнсон
-,bvbinfo,fetch_error,defense_serve,0.0,"Источник недоступен при запросе: HTTPSConnectionPool(host='www.bvbinfo.com', port=443): Max retries exceeded with url: /player.asp?ID=10745 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bvbinfo.com', port=443) at 0x277b25c17f0>, 'Connection to www.bvbinfo.com timed out. (connect timeout=20)'))"
+,bvbinfo,fetch_error,defense_serve,0.0,"Источник недоступен при запросе: HTTPSConnectionPool(host='www.bvbinfo.com', port=443): Max retries exceeded with url: /player.asp?ID=10745 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bvbinfo.com', port=443) at 0x29a56e817f0>, 'Connection to www.bvbinfo.com timed out. (connect timeout=20)'))"
 ,volleybox,fetch_error,defense_serve,0.0,"Источник недоступен при запросе: HTTPSConnectionPool(host='volleybox.net', port=443): Read timed out."
 ,wiki_ru,table_0,defense_serve,2.0,Полное имя | Вячеслав Борисович Красильников
 ,wiki_ru,table_0,defense_serve,2.0,Гражданство | Россия
